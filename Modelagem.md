@@ -2,7 +2,7 @@
 
 <img width="951" height="645" alt="image" src="https://github.com/user-attachments/assets/ba854965-5816-400f-8407-860339bdd406" />
 
-## Especificação dos Casos de Uso
+# Especificação dos Casos de Uso
 
 ### UC01 – Afiliar-se (Consumidor)
 
