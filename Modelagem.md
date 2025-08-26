@@ -267,3 +267,4 @@
 
 ## Diagrama de Classe
 
+<img width="957" height="673" alt="image" src="https://github.com/user-attachments/assets/3638ae1d-1255-4ecb-960a-ecb06a67be49" />
