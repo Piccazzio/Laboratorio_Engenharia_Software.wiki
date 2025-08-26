@@ -15,3 +15,4 @@
   - [Backlog do produto](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Requisitos-do-Produto#backlog-do-produto)
 - [Modelagem](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem)
   - [Diagrama de Casos de Uso](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#diagrama-de-casos-de-uso)
+  - [Especificação dos Casos de Uso](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#especifica%C3%A7%C3%A3o-dos-casos-de-uso)
