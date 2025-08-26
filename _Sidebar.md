@@ -8,7 +8,7 @@
   - [Descrição Sucinta do Produto de software](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Defini%C3%A7%C3%A3o-da-Demanda#3-descri%C3%A7%C3%A3o-sucinta-do-produto-de-software)
   - [Clientes, usuários e demais envolvidos](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Defini%C3%A7%C3%A3o-da-Demanda#4-clientes-usu%C3%A1rios-e-demais-envolvidos)
   - [Principais etapas necessárias para construção](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Defini%C3%A7%C3%A3o-da-Demanda#5-principais-etapas-necess%C3%A1rias-para-constru%C3%A7%C3%A3o)
-  -[Principais critérios de qualidade](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Defini%C3%A7%C3%A3o-da-Demanda#6-principais-crit%C3%A9rios-de-qualidade)
+  - [Principais critérios de qualidade](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Defini%C3%A7%C3%A3o-da-Demanda#6-principais-crit%C3%A9rios-de-qualidade)
 - [Requisitos do Produto](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Requisitos-do-Produto)
 - [Modelagem](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem)
 
