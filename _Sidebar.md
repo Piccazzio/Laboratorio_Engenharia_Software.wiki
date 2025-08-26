@@ -11,5 +11,6 @@
   - [Principais critérios de qualidade](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Defini%C3%A7%C3%A3o-da-Demanda#6-principais-crit%C3%A9rios-de-qualidade)
 - [Requisitos do Produto](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Requisitos-do-Produto)
   - [Requisitos Funcionais](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Requisitos-do-Produto#requisitos-funcionais)
+  - [Requisitos não funcionais](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Requisitos-do-Produto#requisitos-n%C3%A3o-funcionais)
 - [Modelagem](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem)
 
