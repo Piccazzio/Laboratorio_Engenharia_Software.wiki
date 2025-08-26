@@ -1,6 +1,6 @@
 ## Diagrama de Casos de Uso
 
-<img width="1001" height="666" alt="image" src="https://github.com/user-attachments/assets/389d7146-2260-4a8f-8902-40744e23d85b" />
+<img width="951" height="645" alt="image" src="https://github.com/user-attachments/assets/ba854965-5816-400f-8407-860339bdd406" />
 
 ## Diagrama de Classe
 
