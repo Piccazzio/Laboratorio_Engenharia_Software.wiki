@@ -268,3 +268,26 @@
 ## Diagrama de Classe
 
 <img width="957" height="673" alt="image" src="https://github.com/user-attachments/assets/3638ae1d-1255-4ecb-960a-ecb06a67be49" />
+
+## Diagrama de Sequência
+
+### Afiliar-se Farmácia/Distribuidora
+
+<img width="1507" height="676" alt="image" src="https://github.com/user-attachments/assets/16760fae-89c0-40c5-bddf-729065b43518" />
+
+### Afiliar-se Consumidor
+
+<img width="1443" height="678" alt="image" src="https://github.com/user-attachments/assets/49378f52-49d2-4a2e-bab3-cbce9c2303e1" />
+
+### Cadastrar Medicamento
+
+<img width="1697" height="638" alt="image" src="https://github.com/user-attachments/assets/5db10114-094b-428d-9953-ba5f17499942" />
+
+### Filtrar Medicamento
+
+<img width="1782" height="598" alt="image" src="https://github.com/user-attachments/assets/b2689a2b-f50d-4d39-8fe8-375a2510c9de" />
+
+### Gerenciar Medicamento
+
+<img width="1241" height="692" alt="image" src="https://github.com/user-attachments/assets/b36fed77-37bb-42a2-9e9a-cb264dbbc3c3" />
+
