@@ -19,3 +19,4 @@
   - [Diagrama de Classe](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#diagrama-de-classe)
   - [Diagrama de Sequência](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#diagrama-de-sequ%C3%AAncia)
     - [Afiliar-se Farmácia/Distribuidora](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#afiliar-se-farm%C3%A1ciadistribuidora)
+    - [Afiliar-se Consumidor](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#afiliar-se-consumidor)
