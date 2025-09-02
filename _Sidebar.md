@@ -22,3 +22,4 @@
     - [Afiliar-se Consumidor](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#afiliar-se-consumidor)
     - [Cadastrar Medicamento](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#cadastrar-medicamento)
     - [Filtrar Medicamento](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#filtrar-medicamento)
+    - [Gerenciar Medicamentos](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#gerenciar-medicamento)
