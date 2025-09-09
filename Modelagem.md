@@ -267,7 +267,7 @@
 
 ## Diagrama de Classe
 
-<img width="957" height="673" alt="image" src="https://github.com/user-attachments/assets/3638ae1d-1255-4ecb-960a-ecb06a67be49" />
+<img width="1222" height="645" alt="image" src="https://github.com/user-attachments/assets/d7688245-cd21-4fda-808a-fe5ddef39eaa" />
 
 ## Diagrama de Sequência
 
