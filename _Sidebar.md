@@ -25,3 +25,4 @@
     - [Gerenciar Medicamentos](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Modelagem#gerenciar-medicamento)
 - [Protótipos](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos)
   - [Tela Login](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-inicial---login)
+  - [Tela de Cadastro - Instituição](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-cadastro---institui%C3%A7%C3%A3o)
