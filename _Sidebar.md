@@ -30,3 +30,4 @@
   - [Tela Inicial - Site](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-inicial---site)
   - [Tela de Aquisição de Medicamento](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-aquisi%C3%A7%C3%A3o-de-medicamento)
   - [Tela de Perfil do Consumidor](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-perfil-do-consumidor)
+  - [Tela de Perfil da Instituição](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-perfil-da-institui%C3%A7%C3%A3o)
