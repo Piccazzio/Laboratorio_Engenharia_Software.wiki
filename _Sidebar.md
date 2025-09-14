@@ -26,3 +26,7 @@
 - [Protótipos](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos)
   - [Tela Login](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-inicial---login)
   - [Tela de Cadastro - Instituição](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-cadastro---institui%C3%A7%C3%A3o)
+  - [Tela de Cadastro - Consumidor](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-cadastro---consumidor)
+  - [Tela Inicial - Site](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-inicial---site)
+  - [Tela de Aquisição de Medicamento](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-aquisi%C3%A7%C3%A3o-de-medicamento)
+  - [Tela de Perfil do Consumidor](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-perfil-do-consumidor)
