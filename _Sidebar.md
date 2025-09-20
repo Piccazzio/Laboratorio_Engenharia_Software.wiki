@@ -31,6 +31,7 @@
   - [Tela de Aquisição de Medicamento](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-aquisi%C3%A7%C3%A3o-de-medicamento)
   - [Tela de Perfil do Consumidor](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-perfil-do-consumidor)
   - [Tela de Perfil da Instituição](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Prot%C3%B3tipos#tela-de-perfil-da-institui%C3%A7%C3%A3o)
+- [Diagrama de Arquitetura](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Diagrama-de-Arquitetura#diagrama-de-arquitetura-de-projeto)
  - [Arquitetura e Ferramentas](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Descri%C3%A7%C3%A3o-da-arquitetura-do-sistema-e-Ferramentas-utilizadas)
     - [Arquitetura do Sistema (Modelo)](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Descri%C3%A7%C3%A3o-da-arquitetura-do-sistema-e-Ferramentas-utilizadas#arquitetura)
     - [Ferramentas](https://github.com/Piccazzio/Laboratorio_Engenharia_Software/wiki/Descri%C3%A7%C3%A3o-da-arquitetura-do-sistema-e-Ferramentas-utilizadas#ferramentas)
